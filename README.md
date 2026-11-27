@@ -4,8 +4,7 @@
 
 ---
 
-- Cybersecurity Engineer at **ABB Electrification (CDEC)**, via Axcend — OT/ICS product security and
-  VAPT across OT and enterprise environments
+- Cybersecurity Engineer at **ABB Electrification**
 - Building security tooling for ICS/OT: threat simulation, CVE scanning, risk scoring, anomaly detection
 - Open to full-time roles in **OT security, VAPT, and AI-assisted security**
 - **M.Tech, AI & Data Science (Cybersecurity specialisation)** — National Forensic Sciences University, 2026
